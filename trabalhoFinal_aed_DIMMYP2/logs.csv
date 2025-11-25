@@ -1,0 +1,5 @@
+data,ip,acao,info
+2025-01-10,192.168.1.9,LOGIN_FAIL,senha errada
+2025-01-10,192.168.1.9,LOGIN_FAIL,senha errada dnv
+2025-01-11,10.0.0.5,ACCESS,/home
+2025-01-11,203.0.113.8,UPLOAD,arquivo.txt
